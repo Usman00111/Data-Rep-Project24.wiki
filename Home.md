@@ -5,3 +5,31 @@ welcome messafe with a p tag
 current date and time 
 learn more button place holder
 and a footer with links to social media pages and links to 3 different pages like about, privacy policy and contact page
+
+
+this is a add book page:
+![image](https://github.com/user-attachments/assets/b65609cc-e5c4-4482-8ed1-6e0c06ca5b1e)
+
+h1 tag showing add a new book
+then submission form to create a book to add it with the followiing fields described in image 
+and a add book button which adds the book to the database 
+and a footer is displayed and it does same as what is described in footer for home page
+
+
+read books page:
+![image](https://github.com/user-attachments/assets/b11ff90c-96d3-4f19-8c7d-17016342a0fe)
+this page shows the layout and details of the books 
+at the bottom of the image it has two buttons 
+edit and delete 
+also it shows the title at the top of the card 
+
+
+edit button 
+![image](https://github.com/user-attachments/assets/9c9ad7e4-d689-450d-84d9-8cb71d4cf1e1)
+when clicked on edit button it allows you to edit the details entered like on  the add
+book page and click update book will update the book details according to the new input
+
+delete button:
+when clicked the card of the book will be deleted 
+
+
